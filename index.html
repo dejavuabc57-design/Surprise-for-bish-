@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FOR THE BEST ARMY 💜</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #3b0a45, #9b59b6);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            font-family: Arial, sans-serif;
+            color: white;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        button {
+            padding: 15px 35px;
+            font-size: 18px;
+            border: none;
+            border-radius: 30px;
+            background: white;
+            color: #6a0dad;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #f1c40f;
+            transform: scale(1.1);
+        }
+
+        #message {
+            display: none;
+            margin-top: 25px;
+            font-size: 1.3rem;
+            animation: fadeIn 2s ease-in-out forwards;
+        }
+
+        @keyframes fadeIn {
+            from {opacity: 0;}
+            to {opacity: 1;}
+        }
+
+        .heart {
+            position: absolute;
+            font-size: 22px;
+            animation: float 5s linear infinite;
+        }
+
+        @keyframes float {
+            from {
+                transform: translateY(100vh);
+                opacity: 1;
+            }
+            to {
+                transform: translateY(-10vh);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>TO THE MOST PRECIOUS HUMAN 💜</h1>
+    <button onclick="showSurprise()">OPEN YOUR SURPRISE 🎁</button>
+
+    <div id="message">
+        💜 BORAHAAAAE 💜 <br><br>
+        HAPPY GALENTINES DAY BISSSHHHH~ 💅✨ <br><br>
+        YOU ARE ICONIC. YOU ARE UNMATCHED. <br>
+        STAY HAPPY. STAY CHAOTIC. STAY PURPLE. <br><br>
+        I PURPLE YOU 💜
+    </div>
+
+    <script>
+        function showSurprise() {
+            document.getElementById("message").style.display = "block";
+
+            // Hearts 💜
+            for (let i = 0; i < 20; i++) {
+                let heart = document.createElement("div");
+                heart.classList.add("heart");
+                heart.innerHTML = "💜";
+                heart.style.left = Math.random() * 100 + "vw";
+                heart.style.animationDuration = (Math.random() * 3 + 2) + "s";
+                document.body.appendChild(heart);
+            }
+
+            // Flowers 🪻
+            for (let i = 0; i < 15; i++) {
+                let flower = document.createElement("div");
+                flower.classList.add("heart");
+                flower.innerHTML = "🪻";
+                flower.style.left = Math.random() * 100 + "vw";
+                flower.style.animationDuration = (Math.random() * 4 + 3) + "s";
+                document.body.appendChild(flower);
+            }
+        }
+    </script>
+
+</body>
+</html>
